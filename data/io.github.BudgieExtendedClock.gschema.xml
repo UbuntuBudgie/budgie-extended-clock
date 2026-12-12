@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="io.github.BudgieExtendedClock">
+    <key type="b" name="expanded">
+      <default>true</default>
+      <summary>Expanded</summary>
+      <description>Whether the Desktop Clock widget is expanded in Raven.</description>
+    </key>
+  </schema>
+</schemalist>

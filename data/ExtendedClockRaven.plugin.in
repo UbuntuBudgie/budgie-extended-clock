@@ -1,0 +1,7 @@
+[Plugin]
+Module=io.github.BudgieExtendedClock.so
+Name=Desktop Clock
+Description=A clock on your desktop with sunrise, sunset, dawn, dusk, golden hour and day length
+Icon=budgie-extended-clock-symbolic
+Version=@VERSION@
+Website=https://github.com/kubasama/budgie-extended-clock

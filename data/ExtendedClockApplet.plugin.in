@@ -1,0 +1,7 @@
+[Plugin]
+Module=extendedclockapplet
+Name=Extended Clock
+Description=Panel clock with calendar, sun times, alarms and timers
+Icon=budgie-extended-clock-applet-symbolic
+Version=@VERSION@
+Website=https://github.com/kubasama/budgie-extended-clock

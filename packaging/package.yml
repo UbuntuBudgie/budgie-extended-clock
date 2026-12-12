@@ -1,0 +1,33 @@
+# Solus package recipe. After tagging a release, put the tarball's sha256
+# below:  curl -sL <url> | sha256sum
+# (packaging/make-eopkg.sh builds from the local folder instead.)
+name       : budgie-extended-clock
+version    : 2.5.4
+release    : 1
+source     :
+    - https://github.com/kubasama/budgie-extended-clock/archive/refs/tags/v2.5.4.tar.gz : 0000000000000000000000000000000000000000000000000000000000000000
+homepage   : https://github.com/kubasama/budgie-extended-clock
+license    : GPL-2.0-or-later
+component  : desktop.budgie
+summary    : Panel clock with calendar, sun times, world clocks, alarms and timers, plus a desktop clock, for Budgie
+description: |
+    A Budgie panel clock whose menu holds a calendar, a sun graph, today's sun
+    times, world clocks, and alarms and timers. Also a Raven widget that puts a
+    clock with sunrise, sunset, dawn, dusk and day length on the desktop.
+builddeps  :
+    - pkgconfig(budgie-3.0)
+    - pkgconfig(budgie-raven-plugin-3.0)
+    - pkgconfig(gtk+-3.0)
+    - pkgconfig(libpeas-2)
+    - pkgconfig(gtk-layer-shell-0)
+    - pkgconfig(gstreamer-1.0)
+    - vala
+rundeps    :
+    - gstreamer-plugins-base
+    - sound-theme-freedesktop
+setup      : |
+    %meson_configure
+build      : |
+    %ninja_build
+install    : |
+    %ninja_install

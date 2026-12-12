@@ -1,0 +1,5 @@
+namespace ExtendedClock {
+    public const string LIBEXECDIR = "@LIBEXECDIR@";
+    public const string VERSION = "@VERSION@";
+    public const string PKGDATADIR = "@PKGDATADIR@";
+}
