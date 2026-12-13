@@ -11,20 +11,18 @@ A clock for Budgie 10.10 in two parts that share settings:
 
 Use either, or both.
 
-<table>
-  <tr>
-    <td valign="top"><img src="docs/screenshots/panel-menu.png" width="374" alt="Panel menu with calendar, sun graph, sun times, world clocks and alarms"></td>
-    <td valign="top"><img src="docs/screenshots/panel-menu-12h.png" width="292" alt="Panel menu in 12-hour time with some sections switched off"></td>
-  </tr>
-  <tr>
-    <td>The panel menu</td>
-    <td>Sections can be reordered or switched off</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/screenshots/panel-menu.png" width="370" alt="Panel menu with calendar, sun graph, sun times, world clocks and alarms">&nbsp;&nbsp;&nbsp;&nbsp;<img src="docs/screenshots/panel-menu-12h.png" width="370" alt="Panel menu in 12-hour time with some sections switched off">
+</p>
+<p align="center">
+  <img src="docs/screenshots/desktop-clock.png" width="756" alt="Desktop clock with date, sunrise, sunset, dawn, dusk and day length">
+</p>
 
-<img src="docs/screenshots/desktop-clock.png" width="514" alt="Desktop clock with date, sunrise, sunset, dawn, dusk and day length">
+## Check out my other Budgie / Solus projects
 
-*The desktop clock*
+- [Budgie Screenshot Applet (Wayland)](https://github.com/kubasama/budgie-screenshot-applet-wl): take screenshots of a monitor, a window or a selection from the Budgie panel
+- [Budgie Classic Alt-Tab Switcher](https://github.com/kubasama/budgie-classic-alttab-switcher): the classic icon-grid Alt+Tab switcher, brought back for Budgie on Wayland
+- [Software for Solus](https://github.com/kubasama/SolusSoftwareManager): a software manager and updater for Solus, with repository, Flathub and Snap updates in one list
 
 ## Alarms and timers
 
